@@ -1,7 +1,10 @@
 # World Energy Consumption Analysis
 
 ## Objective
-Analyze World Energy Consumption using Python.
+Analyze and visualize global energy consumption trends using exploratory data analysis (EDA) techniques in Python.
+
+## Dataset
+Contains historical world energy consumption data used for exploratory analysis and visualization.
 
 ## Tools
 - Pandas
